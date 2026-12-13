@@ -211,6 +211,20 @@ Python 3.12; the original RL scripts also need `stable-baselines3`, `gymnasium`,
 4. Connect `sc_demand_model.py` to the environment and validate it against a real retail dataset.
 5. Report every method on identical seeds with several training seeds and confidence intervals.
 
+## What to expect next
+
+These are expectations, not results.
+
+- **PPO and DDPG on the corrected simulator.** With normalised actions I expect them to land well above the failed
+  original runs and probably near the evolution-strategy policy (service 99.3%, cost 56,636), and I expect them to stay
+  behind tuned base stock (cost 16,640) unless the action is redefined.
+- **Closing the gap to base stock.** Letting the policy output adjustments to an order-up-to level, which encodes the
+  known structure of the problem, is the most promising route; whether it beats tuned base stock is untested.
+- **A fair multi-agent test.** Joint training with a centralised critic against independent learners will show whether
+  coordination matters in this simulator at all.
+- **Real-data validation.** Replacing the synthetic demand with a retail dataset will show how much of the current
+  behaviour is specific to the generator.
+
 ## References
 
 - Lee, H. L., Padmanabhan, V., Whang, S. (1997). The bullwhip effect in supply chains. *Sloan Management Review*.
