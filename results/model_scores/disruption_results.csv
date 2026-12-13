@@ -1,0 +1,5 @@
+scenario,constant_sl,a2c_sl,constant_cost,a2c_cost,constant_recovery,a2c_recovery,a2c_improvement_sl
+demand_spike,0.7716,0.0455,1261756.26,6718637.74,4,245,-0.7261
+supplier_delay,0.8775,0.0515,347143.3,5786981.35,0,185,-0.826
+demand_drop,0.89,0.0533,276523.48,5643160.67,0,145,-0.8367
+warehouse_stockout,0.8796,0.0515,338168.9,5769378.24,3,280,-0.8281

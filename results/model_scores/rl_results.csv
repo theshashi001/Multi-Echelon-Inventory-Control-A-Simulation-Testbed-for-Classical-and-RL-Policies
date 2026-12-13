@@ -1,0 +1,4 @@
+service_level,fill_rate_mean,total_cost,bullwhip_ratio,episode_reward,method,train_time
+0.0145,0.013,5270037.19,0.0005,-26302.72,PPO,112.37
+0.0518,0.0564,5780512.32,0.0891,-28696.55,A2C,123.48
+0.6698,0.7027,4790847.52,25.9153,-21389.52,DDPG,587.82

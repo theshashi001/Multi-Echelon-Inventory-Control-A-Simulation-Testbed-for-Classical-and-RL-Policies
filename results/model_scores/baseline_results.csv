@@ -1,0 +1,6 @@
+policy,service_level,fill_rate,total_cost,holding_cost,backlog_cost,bullwhip_ratio
+Constant Order,1.0,1.0,111910.46,106800.46,0.0,0.0
+Demand Tracking,1.0,1.0,137500.79,132390.79,0.0,0.1983
+Base Stock,0.9917,0.9951,20700.91,15329.75,400.16,1.1093
+"(s,S) Policy",0.8887,0.8946,949925.17,22340.49,926262.68,32.1023
+EOQ,0.5708,0.6351,2498936.22,69201.88,2425534.34,3.3493

@@ -27,7 +27,3 @@ Thumbs.db
 # Logs
 *.log
 
-# Generated outputs
-outputs/
-results/
-checkpoints/

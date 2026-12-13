@@ -1,0 +1,2 @@
+method,service_level,fill_rate_mean,total_cost,bullwhip_ratio,episode_reward,train_time
+Transformer PPO,0.0145,0.013,5256430.78,0.0,-26234.75,447.44
