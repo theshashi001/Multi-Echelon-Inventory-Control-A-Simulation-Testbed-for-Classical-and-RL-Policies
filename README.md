@@ -1,5 +1,7 @@
 # Multi-Echelon Inventory Control: A Simulation Testbed for Classical and Reinforcement-Learning Policies
 
+> **Part of a larger research initiative:** [Supply Chain Optimization](https://github.com/theshashi001/Supply-Chain-Optimization)
+
 **Module 03 of 04 · Supply Chain Optimization** · [Overview](../README.md)
 
 ## Abstract
