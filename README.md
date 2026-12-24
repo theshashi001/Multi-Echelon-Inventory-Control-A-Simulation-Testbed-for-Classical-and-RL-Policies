@@ -3,7 +3,7 @@
 
 <p align="center">
 
-**Phase 04 of the Supply Chain Optimization Research Initiative**
+**Phase 04 of 05, the Supply Chain Optimization Research Initiative**
 
 A multi-echelon inventory simulation framework for studying replenishment decisions, service-level performance, inventory costs, and learning-based supply-chain control.
 
@@ -18,6 +18,18 @@ A multi-echelon inventory simulation framework for studying replenishment decisi
 [Reproducibility](#reproducibility)
 
 </p>
+
+
+## Part of the Supply Chain Optimization Research Portfolio
+
+This project is one of five interconnected research modules within the **Supply Chain Optimization: Benchmarks and Testbeds for Classical and Learning-Based Methods** initiative.
+
+Explore all five research modules in the central repository:
+
+**[← Back to the Central Supply Chain Optimization Repository](https://github.com/theshashi001/Supply-Chain-Optimization-Benchmarks-and-Testbeds-for-Classical-and-Learning-Based-Methods)**
+
+---
+
 
 ---
 
