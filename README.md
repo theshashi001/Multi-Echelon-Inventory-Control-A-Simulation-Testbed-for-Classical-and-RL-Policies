@@ -809,7 +809,7 @@ This repository is **Phase 04 of 05** in a broader research portfolio investigat
 | **04** | **Multi-Echelon Inventory Control** |
 | 05 | Supplier Selection and Supply-Risk Analytics |
 
-**Complete research portfolio:** [Supply Chain Optimization](https://github.com/theshashi001/Supply-Chain-Optimization)
+**Complete research portfolio:** [Supply Chain Optimization](https://github.com/theshashi001/Supply-Chain-Optimization-Benchmarks-and-Testbeds-for-Classical-and-Learning-Based-Methods)
 
 ---
 
